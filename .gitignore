@@ -1,0 +1,6 @@
+out/
+out2/
+*.bundle.tar.gz
+transcripts.tar.gz
+node_modules/
+.DS_Store
